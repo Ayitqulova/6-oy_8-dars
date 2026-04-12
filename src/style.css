@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import "tailwindcss";
+@source "index.html";
+
+
+@theme{
+    --color-osnovnoy-tekst: #686868;
+	--color-akcentnyy: #2f70d9;
+	--color-cvet-cta: #d95845;
+
+
+}
+
+.extra::after{
+   content: url(./image/Выделение.png); 
+   display: flex;
+   margin-top: -5px;
+   margin-left: -5px;
+}
